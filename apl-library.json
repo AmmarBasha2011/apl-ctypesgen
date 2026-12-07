@@ -1,0 +1,20 @@
+{
+  "name": "ctypesgen",
+  "package": "ctypesgen",
+  "version": "1.0.0",
+  "title": "مكتبة ctypesgen — مكتبة ctypesgen للغة APL للغة APL",
+  "description": "مكتبة ctypesgen للغة APL. كلمات عربية للغة APL تلف حزمة ctypesgen.",
+  "entry": "ctypesgen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ctypesgen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ctypesgen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ctypesgen"
+}
