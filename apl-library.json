@@ -3,7 +3,7 @@
  "package": "ctypesgen",
  "version": "1.0.0",
  "title": "مكتبة ctypesgen للغة APL",
- "description": "مكتبة ctypesgen للغة APL. كلمات عربية للغة APL تلف حزمة ctypesgen.",
+ "description": "توليد روابط ctypes من رؤوس C بأسماء عربية: تحليل الترويسات ومعالجتها المسبقة.",
  "entry": "ctypesgen_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
